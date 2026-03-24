@@ -1,0 +1,5 @@
+build/
+*.user
+CMakeCache.txt
+CMakeFiles/
+*.autosave
